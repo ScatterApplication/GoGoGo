@@ -40,7 +40,7 @@ android {
         }
         //signingConfig = signingConfigs.release
 
-        def myAK = "nuccwiEQk2kTvgl3eF2rKYOxv8i4v3ei"
+        def myAK = "X52g8XXRwxpwa1BR2Td9pBD0tgFdrBcJ"
         manifestPlaceholders = [BAIDU_MAP_AK: myAK]
         buildConfigField "String", "MAPS_API_KEY", "\"${myAK}\""
     }
@@ -134,3 +134,4 @@ dependencies {
         exclude group: 'com.android.support', module: 'support-annotations'
     })
 }
+
